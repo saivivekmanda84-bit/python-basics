@@ -1,0 +1,274 @@
+# collection data types
+# fruits= ["apple","banana","grapes"]
+# list1=[11,20,30,40,50]
+# list2=[True,False,]
+# list3=[True,False,True,False]
+# list4=[True,False,"hello",20.5,10,"false"]
+
+# # outputs
+# print(list2)
+
+# index
+# list1=[10,20,30,40,50]
+# print(list1[-4])
+# print(list1[-3])
+# print(list1[-2])
+# print(list1[-1])
+# print(list[2])
+# print(list1[1])
+# print(list1[4])
+
+# slicing
+# list1=[10,20,30,40,50]
+# print(list1[1:3])
+# print(list1[1:4])
+# print(list1[0:4])
+# str=["pspk","prabhas","balayya","allu arjun"]
+# print(str[:3])
+# print(str[-2:])
+# kalkicast=["prabhas","kamal h","amitha bacchan","deepika p","ssr"]
+# print(kalkicast)
+# kalkicast.append("deesha patani")
+# kalkicast.insert(2,"vijay D")
+# kalkicast.extend(["anudeep","mrunal T","bujji"])
+# print(kalkicast)
+# kalkicast.insert(5,"bhramanandham")
+# print(kalkicast)
+# kalkicast=['prabhas', 'kamal h', 'vijay D', 'amitha bacchan', 'deepika p', 'brahmanandham', 'ssr', 'deesha patani', 'anudeep', 'mrunal T', 'bujji']
+# kalkicast.remove("vijay D")
+# print(kalkicast)
+# kalkicast.pop(6)
+# print(kalkicast)
+# kalkicast[1]="sandeep r v"
+# print(kalkicast)
+
+# cancatination
+# a=[1,2]
+# b=[3,4]
+# c=a+b
+# print(c)
+
+# repetition
+# a=["naidu"]
+# n=int(input("enter the n value"))
+# b=a*n
+# print(b)
+
+# searching and checking:
+# a=[2,4,6,8,10,12,14]
+# print(2 in a)
+# print(3 in a)
+# a=[2,4,6,8,10,12,14]
+# if 2 in a:
+#     print("yes item is present in the list")
+# not in operator:
+# a=[2,4,6,8,10,12,14]
+# print(3 not in a)
+# # index method():
+# print(a.index(10))#4
+# # count():
+# print(a.count(8))#1
+# a=[2,4,6,8,10,12,14]
+# cnt=0
+# for i in range(10):
+#     if i==8:
+#         cnt=cnt+1
+#         print(cnt)
+# sorting:
+# st=[25,12,5,31,13,18,7,45,8,55,68]
+# st.sort()
+# print(st)
+
+# reverse():
+# st=[25,12,5,31,13,18,7,45,8,55,68]
+# st.reverse()
+# print(st)
+# st1=[12,15,6,8]
+# st1.sort(reverse=True)
+# print(st1)
+
+# copying the list:
+# frd1=["a","c","d","a","c","b","a","c","c","a","a"]
+# frd2=frd1.copy()
+# print(frd2)
+# frd1=["a","c","d","a","c","b","a","c","c","a","a"]
+# frd2=frd1.copy()
+# frd2[2]="c"#changing
+# print(frd2)
+
+
+# built-in functions with loops:
+# st=[25,12,5,31,13,18,7,45,8,55,68]
+# print(len(st))#11
+# print(max(st))#68
+# print(min(st))#5
+# print(sum(st))#287
+
+# multiple values using input data to the list:
+# a=input("enter a multiple values:").split()
+# print(a)# string value
+# a.sort()
+# print(a)
+# a.reverse()
+# print(a)
+# a= list(map(int,input("enter a multiple values:").split()))
+# print(a)#21,10,22,5,22 list value
+# a.sort()
+# print(a)
+# a.reverse()
+# print(a)
+
+#traversing a list:
+# using for loop
+# cars=["thar","maruthi800","audi","bmw"]
+# for car in cars:
+#     print("cars=",car)
+    
+# # using index with for loop:
+# cars=["thar","maruthi800","audi","bmw"]
+# a=len(cars)
+# print(len(cars))#4
+# for i in range(0,4):
+#     print("cars=",i,cars[i])
+
+# adding elements using for loop:
+# list1=[]
+# for list in range(0,5):
+#     a = input("value:")
+#     list1.append(a)
+# print(list1)
+# frnds=[]
+# n=int(input("enter a n value:"))
+# for list in range(0,n):
+#     a=input("enter a frd:")
+#     frnds.append(a)
+# print(frnds)
+
+# give the input values to the lists from 0 to 10
+# list1=[]
+# n=int(input("enter a n value:"))
+# for i in range(0,n):
+#     # a=input("value")
+#     list1.append(i)
+# print(list1)
+
+# sum of list items=10 20 30 40 50 without using sum ().
+# list1=[10,20,30,40,50]
+# sum=0
+# for i in list1:
+#     sum=sum+i
+# print(sum)
+# list1=[10,20,30,40,50]
+# sum=1
+# for i in list1:
+#     sum=sum*i
+# print(sum)
+
+# convert["p","y","t","h""o","n"] to python
+# word=["p","y","t","h","o","n"]
+# str1=""
+# for i in word:
+#     str1=str1+i
+# print(str1)
+
+#find the max and min number from list without using max()and min().
+# list1=[10,20,4,6,94,22,40,50]
+# list1.sort()
+# print(list1)
+# print("max value of list:",list1[7])
+# print("min value of list:",list1[0])
+
+# #find the max and min number from list without using max()and min(),sort().
+# list1=[10,20,4,6,94,22,40,50]
+# max1=list1[0]
+# min1=list1[0]
+# for num in list1:
+#     if num>max1:
+#         max1=num
+#     if num<min1:
+#         min1=num
+# print(max1)
+# print(min1)
+# searching for an element in a list:
+# list1=["sai","vivek","aravind","siddu"]
+# searching_name=input("enter the name to be found:")
+# found=False
+# for i in list1:
+#     if searching_name==i:
+#         found=True
+# if found:
+#     print("yes")
+# else:
+#     print("no")
+# count even and odd  no n:
+# list=[25,12,5,31,13,18,7,45,8,55,68]
+# even_cnt=0
+# odd_cnt=0
+# for i in range(len(list)):
+#     if list[i]%2==0:
+#         even_cnt+=1 
+#     else:
+#         odd_cnt+=1
+# print("even numbers:",even_cnt)
+# print("odd numbers:",odd_cnt)
+
+#reversing thr elements without reverse():
+# list=[25,12,5,31,13,18,7,45,8,55,68]
+# revers_list= []
+# for i in range(len(list)-1,-1,-1):
+#     revers_list.append(list[i])
+# print(revers_list)
+
+#reversing thr elements with reverse():
+# list=[25,12,5,31,13,18,7,45,8,55,68]
+# list.reverse()
+# print(list)
+#removing all negative numbers using loop:
+# list=[25,12,-5,31,-13,18,-7,45,-8,55,68]
+# positive_num=[]
+# for i in range(len(list)):
+#     if list[i]>=0:
+#         positive_num.append(list[i])
+# print(positive_num)
+#multiple each elements in the list:
+# list=[25,12,-5,31,-13,18,-7,45,-8,55,68]
+# m=int(input("enter a number:"))
+# multiple =[]
+# for i in list:
+#     multiple.append(i*m)
+# print(multiple)
+#average
+# list=[25,12,5,31,13,18,7,45,8,55,68]
+# average_num=sum(list)/len(list)
+# print(average_num)
+# # cnt how many positive,neg,zero in list:
+# list=[25,-12,5,0,13,18,0,45,-8,55,-68]
+# positive_cnt=0
+# negative_cnt=0
+# zero_cnt=0
+# for i in range(len(list)):
+#     if list[i]>0:
+#         positive_cnt+=1 
+#     elif list[i]<0:
+#         negative_cnt+=1
+#     else:
+#         zero_cnt+=1
+# print("no of positive numbers:",positive_cnt)
+# print("no of negative numbers:",negative_cnt)
+# print("no of zero numbers:",zero_cnt)
+# remove duplicate elements in list
+# list1=[25,-12,5,0,13,18,0,45,-8,55,-68]
+# unique_number=list(set(list1))
+# print(unique_number)
+# list=[25,-12,5,0,13,18,0,45,-8,55,-68]
+# even_num=[]
+# odd_num=[]
+# for i in range(len(list)):
+#         if list[i]%2==0:
+#             even_num.append(i)
+#         odd_num.append(i)
+#         even_num=i
+# else:
+#         odd_num=i
+# print("even number:",even_num)
+# print("odd numbers:",odd_num)
